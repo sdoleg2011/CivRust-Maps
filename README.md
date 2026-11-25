@@ -11,11 +11,12 @@ Rust скачивает кастомную карту по `server.levelurl` **�
 | Файл | Где используется | Прямая ссылка |
 |---|---|---|
 | `hub_v2.map` | инстанс HUB (`server/hub`, режимы Wave Defense, Sky Wars, Sea Battle) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/hub_v2.map` |
+| `SeaWars-Tidevault-v25-Team.map` | инстанс SEAWARS (`server/seawars`, турнир Sea Battle на 4 команды) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v25-Team.map` |
 
 ## Правила
 
 1. **Меняешь карту — меняй имя файла** (`hub_v3.map` и так далее) и правь `MAPURL`
-   в `server/start-hub-custom.bat`. Клиенты кэшируют карту по URL: со старым именем
+   в `server/start-hub-custom.bat` (для SeaWars — `MAPFILE` и `MAPURL` в `server/start-seawars.bat`). Клиенты кэшируют карту по URL: со старым именем
    часть игроков останется на прежней карте и будет проваливаться сквозь мир.
 2. Файл на GitHub обязан быть ровно тем, что лежит в `server/maps` — иначе сервер и
    игроки окажутся в разных мирах.
