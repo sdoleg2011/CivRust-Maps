@@ -11,7 +11,8 @@ Rust скачивает кастомную карту по `server.levelurl` **�
 | Файл | Где используется | Прямая ссылка |
 |---|---|---|
 | `hub_v2.map` | инстанс HUB (`server/hub`, режимы Wave Defense, Sky Wars, Sea Battle) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/hub_v2.map` |
-| `SeaWars-Tidevault-v29-Team.map` | инстанс SEAWARS (`server/seawars`, турнир Sea Battle на 4 команды), финальная | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29-Team.map` |
+| `SeaWars-Tidevault-v29.2-Team.map` | инстанс SEAWARS (`server/seawars`, турнир Sea Battle на 4 команды), финальная | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29.2-Team.map` |
+| `SeaWars-Tidevault-v29-Team.map` | прежняя версия SEAWARS, не используется | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29-Team.map` |
 | `SeaWars-Tidevault-v25-Team.map` | прежняя версия SEAWARS, не используется | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v25-Team.map` |
 
 ## Правила
