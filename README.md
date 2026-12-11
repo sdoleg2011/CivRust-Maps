@@ -10,7 +10,8 @@ Rust скачивает кастомную карту по `server.levelurl` **�
 
 | Файл | Где используется | Прямая ссылка |
 |---|---|---|
-| `hub_v2.map` | инстанс HUB (`server/hub`, режимы Wave Defense, Sky Wars, Sea Battle) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/hub_v2.map` |
+| `MiniGames-Phase01-Lobby-v41.map` | инстанс HUB (`server/hub`, MINIGAMES SERVER), текущая с 11.12.2026: карта маппера — лобби-деревня, паркур, ринг, тир и площадки всех режимов | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/MiniGames-Phase01-Lobby-v41.map` |
+| `hub_v2.map` | прежняя карта HUB, не используется | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/hub_v2.map` |
 | `SeaWars-Tidevault-v29.4-Team.map` | инстанс SEAWARS (`server/seawars`, турнир Sea Battle на 4 команды), финальная (28.11 вечер: коллайдеры в устьях грота, правки лобби и пьедестала) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29.4-Team.map` |
 | `SeaWars-Tidevault-v29.3b-Team.map` | инстанс SEAWARS (`server/seawars`, турнир Sea Battle на 4 команды), прежняя (v29.3, перевыгруженная маппером 28.11: сущности в списке префабов) | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29.3b-Team.map` |
 | `SeaWars-Tidevault-v29.3-Team.map` | прежняя версия SEAWARS, не используется | `https://raw.githubusercontent.com/sdoleg2011/CivRust-Maps/main/SeaWars-Tidevault-v29.3-Team.map` |
